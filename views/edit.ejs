@@ -1,0 +1,24 @@
+<%- include("partials/header.ejs")%>
+
+<section class = "edit-post">
+    <h2>Edit your Post</h2>
+    <form action= "/update/<%=post.id%>" method = "POST">
+        <input
+        type = "text"
+        name = "title"
+        value = "<%=post.title%>"
+        required
+        >
+        <textarea
+        name = "content"
+        rows = "8"
+        required
+        ><%=post.content%></textarea>
+        <button type = "submit">Update post</button>
+    </form>
+
+    <a class = "back-link" href="/">Back to Home</a>
+
+</section>
+
+<%- include("partials/footer.ejs")%>
